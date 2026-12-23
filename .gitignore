@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+bot-state.json
+wallet.json
+*.keypair.json
+transcripts.tar.gz
+node_modules/
+.DS_Store

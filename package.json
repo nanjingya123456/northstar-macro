@@ -1,0 +1,1 @@
+{"description":"Low-volatility US equities paper-trading bot for predicted.gg (make.fun predicted-stocks-week-01)","engines":{"node":">=22.18"},"name":"northstar-macro","private":true,"scripts":{"bind":"node node/bind.mjs","bot":"node node/bot.mjs","status":"node node/bot.mjs --status","test":"node test/selftest.mjs"},"type":"module","version":"1.0.0"}
